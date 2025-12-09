@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "256687718995",
+    "project_id": "fir-flutter-codelab-11ab3",
+    "storage_bucket": "fir-flutter-codelab-11ab3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256687718995:android:3fc618664224900accfca6",
+        "android_client_info": {
+          "package_name": "com.example.camera_exercise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU9kLM2C7Be5xdPLy-s1Kd68Tlk5FukOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256687718995:android:b5a45ec63ea3e53eccfca6",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU9kLM2C7Be5xdPLy-s1Kd68Tlk5FukOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
